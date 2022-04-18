@@ -43,4 +43,4 @@
     - 90분 작업 시 쉬는 시간 10분
 
 ---
-* 작성자 : `Millie`
+* Written by `Millie`
